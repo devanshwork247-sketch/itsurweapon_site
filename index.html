@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>itsurweapon — Stealth Exam &amp; Interview Overlay Tools</title>
+  <meta name="description" content="Explore svc host (exam specific) and svc weapon (interview &amp; exam specific) with exact interactive windows. Hover or click any control to see what it does. No login, no sign-up.">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+
+<!-- Floating Pill Navbar (No Login / No Sign-in) -->
+<div class="nav-wrap">
+  <header class="nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="4" width="14" height="11" rx="2.5" stroke="#0284c7" stroke-width="1.8" fill="rgba(14,165,233,0.14)"/>
+          <rect x="7" y="8" width="14" height="11" rx="2.5" stroke="#6d28d9" stroke-width="1.8" fill="#ffffff"/>
+          <path d="M13 13l5 2.5-2 1-1 2z" fill="#06132b"/>
+        </svg>
+      </span>
+      <span>itsurweapon</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#interactive">Interactive Windows</a>
+      <a href="#tools">Tools</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="https://www.instagram.com/itsurweapon/" target="_blank" rel="noopener noreferrer" class="nav-ghost">Instagram</a>
+      <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="nav-pill">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.5 10.8l6.8 2.4 2.4 6.8 3.6-4.2 4.7 3.5z"/><path d="m9.3 13.2 8.7-6.7"/></svg>
+        Telegram
+      </a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <!-- Hero Section -->
+  <section class="hero">
+    <svg class="hero-waves" viewBox="0 0 1440 640" fill="none" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M760 620C930 480 1070 500 1240 350C1340 260 1410 170 1460 90" stroke="url(#itsWave)" stroke-width="1.6"/>
+      <path d="M700 620C900 440 1050 470 1230 300C1340 200 1415 115 1470 40" stroke="url(#itsWave)" stroke-width="1.2"/>
+      <path d="M830 630C980 510 1120 530 1280 390C1375 310 1430 225 1470 155" stroke="url(#itsWave)" stroke-width="1"/>
+      <defs>
+        <linearGradient id="itsWave" x1="700" y1="620" x2="1460" y2="40" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#0ea5e9" stop-opacity="0"/>
+          <stop offset="0.5" stop-color="#2563eb" stop-opacity="0.38"/>
+          <stop offset="1" stop-color="#7c3aed" stop-opacity="0.22"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>
+            Overlays that<br>
+            <span class="grad-text">whisper,</span><br>
+            never <span class="grad-text">shout.</span>
+          </h1>
+          <p class="hero-sub">
+            Two stealth desktop tools built for real exams and live interviews — <strong>svc host</strong> and <strong>svc weapon</strong>. Hover or click any button inside both real windows below before messaging us directly.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#interactive" class="btn-primary">
+              Try Interactive Windows
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.5 10.8l6.8 2.4 2.4 6.8 3.6-4.2 4.7 3.5z"/><path d="m9.3 13.2 8.7-6.7"/></svg>
+              Contact on Telegram
+            </a>
+          </div>
+
+          <div class="direct-row" aria-label="Direct contact channels">
+            <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="contact-chip">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.5 10.8l6.8 2.4 2.4 6.8 3.6-4.2 4.7 3.5z"/></svg>
+              t.me/itsurweapon
+            </a>
+            <a href="https://www.instagram.com/itsurweapon/" target="_blank" rel="noopener noreferrer" class="contact-chip">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+              @itsurweapon
+            </a>
+            <a href="mailto:svcweapon@gmail.com" class="contact-chip" data-copy-email="svcweapon@gmail.com">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              svcweapon@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Dark Feature Card on Top (Tool Features Only) -->
+        <aside class="spec-card" aria-label="Why itsurweapon">
+          <div class="spec-top">
+            <span>Why itsurweapon</span>
+            <span class="live-pill">LIVE</span>
+          </div>
+
+          <ul class="spec-list">
+            <li class="spec-item">
+              <span class="spec-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Undetectable Screen &amp; Taskbar Stealth</strong>
+                <span>Invisible to screen sharing, screen capture, and Alt+Tab while staying always on top for you.</span>
+              </div>
+            </li>
+            <li class="spec-item">
+              <span class="spec-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Human-Like Auto-Typer &amp; Keyboard Lock</strong>
+                <span>Types answers naturally at custom WPM speed and keeps your keystrokes hidden from exam portals.</span>
+              </div>
+            </li>
+            <li class="spec-item">
+              <span class="spec-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Instant Screenshot, OCR &amp; Live Voice</strong>
+                <span>Snap questions straight to AI, extract on-screen text, or transcribe interviewer audio in real time.</span>
+              </div>
+            </li>
+            <li class="spec-item">
+              <span class="spec-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Adjustable Opacity &amp; Instant Hide</strong>
+                <span>Fade transparency smoothly over any screen and vanish or restore in a split second via hotkeys.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="spec-foot">
+            <span class="mono">EXAM &amp; INTERVIEW SUITE</span>
+            <span class="spec-brand">itsurweapon</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="trust-bar">
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span>Screen-Share &amp; Capture Invisible</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+          </span>
+          <span>Hover &amp; Click Real Tool UIs</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M21.5 3.5 2.5 10.8l6.8 2.4 2.4 6.8 3.6-4.2 4.7 3.5z"/></svg>
+          </span>
+          <span>Fast Human Reply on Telegram</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Tool Windows Section -->
+  <section class="interactive-section" id="interactive" aria-labelledby="interactive-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="interactive-title">Exact interactive <span class="grad-text">tool windows.</span></h2>
+        </div>
+        <p>Switch between <strong>svc host</strong> and <strong>svc weapon</strong>. <strong>Hover or click</strong> any button—including inside the <strong>Settings</strong> page—to see what it does, or drag edges to resize.</p>
+      </div>
+
+      <div class="tool-switcher">
+        <div class="switcher-tabs" role="tablist" aria-label="Select interactive tool window">
+          <button type="button" class="switch-btn is-active" data-switch-tool="svchost">
+            <span>svc host</span>
+            <span class="switch-badge">Exam Specific</span>
+          </button>
+          <button type="button" class="switch-btn" data-switch-tool="svcweapon">
+            <span>svc weapon</span>
+            <span class="switch-badge">Interview &amp; Exam</span>
+          </button>
+        </div>
+
+        <div class="stage-controls">
+          <span class="stage-pill" id="stage-size-badge">svc host · 820 × 510 px</span>
+          <button type="button" class="stage-reset" id="stage-reset-btn">Reset Window Size</button>
+        </div>
+      </div>
+
+      <div class="stage-canvas" id="stage-canvas">
+        <span class="stage-hint">HOVER OR CLICK ANY BUTTON / SETTING TO INSPECT · DRAG TITLE BAR TO MOVE · DRAG EDGES OR CORNER TO RESIZE</span>
+
+        <div class="hidden-overlay-banner" id="hidden-banner" hidden>
+          <strong id="hidden-title">Window hidden</strong>
+          <p>Just like pressing Hide or the close button in the real tool — your session stays ready in the background.</p>
+          <button type="button" class="restore-btn" id="restore-win-btn">Restore Window</button>
+        </div>
+
+        <!-- ================================================================
+             WINDOW 1: svc host (Exact Win32 GDI UI)
+             ================================================================ -->
+        <!-- ================================================================
+             WINDOW 1: svc host (Exact Win32 GDI Overlay UI)
+             ================================================================ -->
+        <div class="sim-win svchost-win" id="win-svchost" aria-label="svc host interactive window">
+          <div class="resize-handle rh-l" data-resize="l" data-tip-group="svc host · Window" data-tip-title="Left Edge Resize" data-tip-body="Drag the left edge inward or outward to adjust the window width smoothly."></div>
+          <div class="resize-handle rh-r" data-resize="r" data-tip-group="svc host · Window" data-tip-title="Right Edge Resize" data-tip-body="Drag the right edge to widen or narrow the overlay without moving its top-left corner."></div>
+          <div class="resize-handle rh-b" data-resize="b" data-tip-group="svc host · Window" data-tip-title="Bottom Edge Resize" data-tip-body="Drag the bottom edge down or up to change the height of both the browser and sidebar."></div>
+          <div class="resize-handle rh-br" data-resize="br" data-tip-group="svc host · Window" data-tip-title="Corner Resize" data-tip-body="Drag the bottom-right corner diagonally to resize width and height at the same time."></div>
+
+          <!-- Header Bar (36px exact) -->
+          <div class="svchost-header" id="sv-header" data-tip-group="svc host · Header" data-tip-title="Title Bar (Drag to Move)" data-tip-body="Grab and drag anywhere on this top bar to reposition svc host anywhere over your exam screen.">
+            <div class="sv-hdr-group" id="sv-left-btns">
+              <button type="button" class="sv-btn" data-sv-act="snap" data-tip-group="svc host · Top Bar" data-tip-title="Snap (Screenshot to Chat)" data-tip-body="Briefly hides svc host, captures the exam screen behind it, and pastes the screenshot image straight into your AI chat (Hotkey: Ctrl + Shift + S).">
+                <svg class="sv-ico" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3"/><path d="M8.5 6 10 4h4l1.5 2"/></svg>
+                <span>Snap</span>
+              </button>
+              <button type="button" class="sv-btn" data-sv-act="ocr" data-tip-group="svc host · Top Bar" data-tip-title="OCR (Screen Text Capture)" data-tip-body="Captures the exam screen, extracts all visible question text automatically, and pastes that text right into your active AI prompt.">
+                <svg class="sv-ico" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>
+                <span>OCR</span>
+              </button>
+              <button type="button" class="sv-btn sv-nav-sq" data-sv-act="back" data-tip-group="svc host · Top Bar" data-tip-title="&lt; (Back)" data-tip-body="Goes back one page inside the embedded browser panel.">&lt;</button>
+              <button type="button" class="sv-btn sv-nav-sq" data-sv-act="fwd" data-tip-group="svc host · Top Bar" data-tip-title="&gt; (Forward)" data-tip-body="Goes forward one page inside the embedded browser panel.">&gt;</button>
+              <button type="button" class="sv-btn sv-nav-sq" data-sv-act="reload" data-tip-group="svc host · Top Bar" data-tip-title="R (Reload)" data-tip-body="Reloads the current webpage inside the embedded browser.">R</button>
+              <button type="button" class="sv-btn" data-sv-act="home" data-tip-group="svc host · Top Bar" data-tip-title="Google (Home)" data-tip-body="Navigates the embedded browser immediately back to Google home.">Google</button>
+            </div>
+
+            <div class="sv-hdr-title" id="sv-hdr-title">svchost  |  Service Host</div>
+
+            <div class="sv-hdr-group">
+              <button type="button" class="sv-btn" id="sv-type-btn" data-sv-act="type" data-tip-group="svc host · Top Bar" data-tip-title="Type: OFF / ON (Keyboard Lock)" data-tip-body="When turned ON, your physical keyboard types only inside svc host—blocking the exam portal behind it from seeing any keystrokes (Hotkey: Ctrl + Shift + F).">Type: OFF</button>
+              <button type="button" class="sv-btn sv-nav-sq" data-sv-act="op-down" data-tip-group="svc host · Top Bar" data-tip-title="- (Opacity Down)" data-tip-body="Decreases window opacity so you can see the exam question right behind the overlay.">-</button>
+              <button type="button" class="sv-btn sv-nav-sq" data-sv-act="op-up" data-tip-group="svc host · Top Bar" data-tip-title="+ (Opacity Up)" data-tip-body="Increases window opacity up to 100% for crisp text readability.">+</button>
+              <button type="button" class="sv-btn sv-nav-sq" id="sv-settings-btn" data-sv-act="settings" aria-label="Settings" data-tip-group="svc host · Top Bar" data-tip-title="⚙ Settings" data-tip-body="Opens the Overlay Settings screen to adjust Opacity, Interface Color, Always On Top, and all 4 Global Hotkeys.">
+                <svg class="ico" viewBox="0 0 24 24" style="width:13px;height:13px;"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+              </button>
+              <button type="button" class="sv-btn" data-sv-act="hide" data-tip-group="svc host · Top Bar" data-tip-title="Hide" data-tip-body="Instantly hides svc host from screen while keeping your session and auto-typer intact. Press Shift + Space to bring it back.">Hide</button>
+              <button type="button" class="sv-btn sv-close sv-nav-sq" data-sv-act="close" data-tip-group="svc host · Top Bar" data-tip-title="X (Close)" data-tip-body="Cleanly closes the svc host overlay process.">X</button>
+            </div>
+          </div>
+
+          <!-- Main Split View (70% Browser + 30% Sidebar) -->
+          <div class="svchost-body" id="sv-main-body">
+            <div class="sv-browser" data-tip-group="svc host · Browser" data-tip-title="Stealth Browser Panel (70%)" data-tip-body="Full interactive browser hidden from screen sharing & proctor capture. Switch seamlessly between Google, ChatGPT, and DeepSeek.">
+              <!-- Dark Google Home Replica -->
+              <div class="sv-page sv-google-page" id="sv-page-google">
+                <div class="svg-top">
+                  <div class="svg-links">
+                    <span>About</span>
+                    <span>Store</span>
+                  </div>
+                  <div class="svg-links">
+                    <span>Gmail</span>
+                    <span>Images</span>
+                    <span class="svg-dots" aria-hidden="true">⋮⋮⋮</span>
+                    <span class="svg-signin">Sign in</span>
+                  </div>
+                </div>
+                <div class="svg-center">
+                  <div class="svg-wordmark">Google</div>
+                  <div class="svg-searchbar" data-tip-group="svc host · Browser" data-tip-title="Embedded Google Search" data-tip-body="Search anything inside the invisible overlay browser without leaving or unfocusing your exam screen.">
+                    <span class="svg-plus">+</span>
+                    <span class="svg-placeholder"></span>
+                    <span class="svg-tools">
+                      <svg viewBox="0 0 24 24" class="svg-ico"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v4"/></svg>
+                      <svg viewBox="0 0 24 24" class="svg-ico"><rect x="4" y="5" width="16" height="14" rx="4"/><circle cx="12" cy="12" r="2.8"/></svg>
+                      <span class="svg-aimode">✦ AI Mode</span>
+                    </span>
+                  </div>
+                  <div class="svg-chips">
+                    <span>Create images</span>
+                    <span>Ask about files</span>
+                    <span>Brainstorm</span>
+                    <span>I'm Feeling Lucky</span>
+                  </div>
+                  <div class="svg-lang">
+                    Google offered in: <a href="#interactive" onclick="return false;">हिन्दी</a> <a href="#interactive" onclick="return false;">বাংলা</a> <a href="#interactive" onclick="return false;">తెలుగు</a> <a href="#interactive" onclick="return false;">मराठी</a> <a href="#interactive" onclick="return false;">தமிழ்</a> <a href="#interactive" onclick="return false;">ગુજરાતી</a>
+                  </div>
+                </div>
+                <div class="svg-footer">
+                  <div class="svg-foot-top">India</div>
+                  <div class="svg-foot-bot">
+                    <span>Advertising &nbsp; Business &nbsp; How Search works</span>
+                    <span>Privacy &nbsp; Terms &nbsp; Settings</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dark ChatGPT Page Replica -->
+              <div class="sv-page sv-ai-page" id="sv-page-chatgpt" hidden>
+                <div class="sva-top">
+                  <span class="sva-pill">ChatGPT ▾</span>
+                  <span class="sva-badge">✦ Upgrade</span>
+                </div>
+                <div class="sva-mid">
+                  <div class="sva-heading">What's on the agenda today?</div>
+                  <div class="sva-composer">
+                    <span class="sva-plus">+</span>
+                    <span class="sva-input-ph">Ask anything — paste screenshots or OCR text directly</span>
+                    <span class="sva-voice">lll</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dark DeepSeek Page Replica -->
+              <div class="sv-page sv-ai-page" id="sv-page-deepseek" hidden>
+                <div class="sva-top">
+                  <span class="sva-pill" style="color:#60a5fa;">deepseek</span>
+                  <span class="sva-badge">DeepThink (R1)</span>
+                </div>
+                <div class="sva-mid">
+                  <div class="sva-heading">How can I help you today?</div>
+                  <div class="sva-composer">
+                    <span class="sva-plus">+</span>
+                    <span class="sva-input-ph">Message DeepSeek — paste code or reasoning prompt</span>
+                    <span class="sva-voice" style="background:#3b82f6;color:#fff;">↑</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sv-scrollbar" aria-hidden="true"><div class="sv-scroll-thumb"></div></div>
+              <div class="sv-flash" id="sv-flash"></div>
+            </div>
+
+            <aside class="sv-sidebar">
+              <button type="button" class="sv-side-btn" data-sv-act="site-google" data-tip-group="svc host · Sidebar" data-tip-title="Google" data-tip-body="Opens Google inside the stealth browser panel for quick web lookups.">Google</button>
+              <button type="button" class="sv-side-btn" data-sv-act="site-chatgpt" data-tip-group="svc host · Sidebar" data-tip-title="ChatGPT" data-tip-body="Opens ChatGPT inside the stealth browser panel so you can paste screenshots or OCR questions directly.">ChatGPT</button>
+              <button type="button" class="sv-side-btn" data-sv-act="site-deepseek" data-tip-group="svc host · Sidebar" data-tip-title="DeepSeek" data-tip-body="Opens DeepSeek inside the stealth browser panel for fast coding and reasoning answers.">DeepSeek</button>
+
+              <div class="sv-side-row-2">
+                <button type="button" class="sv-side-btn is-green" data-sv-act="copy" data-tip-group="svc host · Sidebar" data-tip-title="Copy" data-tip-body="Copies the highlighted answer from the browser into svc host's protected internal buffer—even when exam portals block or clear the Windows clipboard.">Copy</button>
+                <button type="button" class="sv-side-btn is-green" data-sv-act="paste" data-tip-group="svc host · Sidebar" data-tip-title="Paste" data-tip-body="Pastes your copied text straight into the auto-typer box below so you can type it out cleanly.">Paste</button>
+              </div>
+
+              <textarea class="sv-textarea" id="sv-textarea" placeholder="Paste or type text to auto-type..." spellcheck="false" data-tip-group="svc host · Auto-Typer" data-tip-title="Auto-Typer Text Box" data-tip-body="Holds the answer text you want typed out into the exam portal behind svc host. Works even without stealing window focus."></textarea>
+
+              <div class="sv-wpm-row" data-tip-group="svc host · Auto-Typer" data-tip-title="WPM Speed Slider (10 - 200 WPM)" data-tip-body="Controls how fast the auto-typer simulates keystrokes into the exam window, from slow natural typing (10 WPM) up to 200 WPM.">
+                <span id="sv-wpm-label">60 WPM</span>
+                <input type="range" id="sv-wpm-slider" min="10" max="200" value="60" aria-label="Auto-type speed WPM">
+              </div>
+
+              <div class="sv-side-row-4">
+                <button type="button" class="sv-side-btn is-green" data-sv-act="start" data-tip-group="svc host · Auto-Typer" data-tip-title="Start" data-tip-body="Begins typing the text from the box above character-by-character into the focused exam input behind the overlay.">Start</button>
+                <button type="button" class="sv-side-btn is-amber" id="sv-pause-btn" data-sv-act="pause" data-tip-group="svc host · Auto-Typer" data-tip-title="Pause / Resume" data-tip-body="Pauses live auto-typing mid-sentence and lets you resume from the exact character where you left off.">Pause</button>
+                <button type="button" class="sv-side-btn is-red" data-sv-act="stop" data-tip-group="svc host · Auto-Typer" data-tip-title="Stop" data-tip-body="Immediately stops auto-typing while keeping your text inside the box.">Stop</button>
+                <button type="button" class="sv-side-btn is-grey" data-sv-act="reset" data-tip-group="svc host · Auto-Typer" data-tip-title="Reset" data-tip-body="Stops auto-typing and clears the text box so it's ready for the next answer.">Reset</button>
+              </div>
+            </aside>
+          </div>
+
+          <!-- EXACT Settings Screen (Overlay Settings from Page 2) -->
+          <div class="sv-settings" id="sv-settings-view" hidden>
+            <div class="sv-settings-panel">
+              <strong style="font-size:14px;">Overlay Settings</strong>
+
+              <div class="sv-settings-card">
+                <span style="color:rgb(196,206,224);font-weight:600;">Appearance &amp; Stealth</span>
+                <div class="sv-settings-row" data-tip-group="svc host · Settings" data-tip-title="Window Opacity Slider" data-tip-body="Drag to adjust exact overlay transparency from 30% to 100%. Saved automatically for your next launch.">
+                  <span>Window Opacity</span>
+                  <div style="display:flex;align-items:center;gap:8px;flex:1;max-width:260px;">
+                    <input type="range" id="sv-op-slider" min="30" max="100" value="100" style="flex:1;accent-color:var(--sv-accent);">
+                    <span id="sv-op-pct">100%</span>
+                  </div>
+                </div>
+                <div class="sv-settings-row">
+                  <span>Interface Color</span>
+                  <div class="sv-swatches">
+                    <button type="button" class="sv-swatch is-selected" data-sv-color="#1ca0e3" style="background:#1ca0e3;" aria-label="Sky Cyan" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Sky Cyan)" data-tip-body="Switches the overlay accent color for active toggles, sliders, and buttons."></button>
+                    <button type="button" class="sv-swatch" data-sv-color="#00c4cc" style="background:#00c4cc;" aria-label="Teal" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Teal)" data-tip-body="Switches the overlay accent color to Teal."></button>
+                    <button type="button" class="sv-swatch" data-sv-color="#44e034" style="background:#44e034;" aria-label="Bright Green" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Green)" data-tip-body="Switches the overlay accent color to Bright Green."></button>
+                    <button type="button" class="sv-swatch" data-sv-color="#d8b4fe" style="background:#d8b4fe;" aria-label="Lavender" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Lavender)" data-tip-body="Switches the overlay accent color to Lavender."></button>
+                    <button type="button" class="sv-swatch" data-sv-color="#facc15" style="background:#facc15;" aria-label="Yellow" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Yellow)" data-tip-body="Switches the overlay accent color to Yellow."></button>
+                    <button type="button" class="sv-swatch" data-sv-color="#f3be96" style="background:#f3be96;" aria-label="Peach" data-tip-group="svc host · Settings" data-tip-title="Interface Color (Peach)" data-tip-body="Switches the overlay accent color to Peach."></button>
+                  </div>
+                </div>
+                <div class="sv-settings-row">
+                  <span>Always On Top (Re-assert Z-Order)</span>
+                  <button type="button" class="sv-btn is-on" id="sv-topmost-btn" data-sv-act="topmost" style="min-width:64px;" data-tip-group="svc host · Settings" data-tip-title="Always On Top (Re-assert Z-Order)" data-tip-body="Keeps svc host pinned above full-screen or locked-down exam apps and automatically re-promotes it if another window tries to cover it.">ON</button>
+                </div>
+              </div>
+
+              <div class="sv-settings-card">
+                <span style="color:rgb(196,206,224);font-weight:600;">Global Hotkeys</span>
+                <div class="sv-settings-row">
+                  <span>Toggle Visibility</span>
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <span class="sv-hk-val" style="color:rgb(156,166,184);">Shift + Space</span>
+                    <button type="button" class="sv-hk-change" data-sv-hk="0" data-tip-group="svc host · Hotkeys" data-tip-title="Change: Toggle Visibility" data-tip-body="Rebind the global shortcut that hides or restores svc host instantly from anywhere (Default: Shift + Space).">Change</button>
+                  </div>
+                </div>
+                <div class="sv-settings-row">
+                  <span>Cycle Opacity</span>
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <span class="sv-hk-val" style="color:rgb(156,166,184);">Ctrl + Shift + O</span>
+                    <button type="button" class="sv-hk-change" data-sv-hk="1" data-tip-group="svc host · Hotkeys" data-tip-title="Change: Cycle Opacity" data-tip-body="Rebind the hotkey that steps window transparency down or up without touching the mouse (Default: Ctrl + Shift + O).">Change</button>
+                  </div>
+                </div>
+                <div class="sv-settings-row">
+                  <span>Screenshot to Chat</span>
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <span class="sv-hk-val" style="color:rgb(156,166,184);">Ctrl + Shift + S</span>
+                    <button type="button" class="sv-hk-change" data-sv-hk="2" data-tip-group="svc host · Hotkeys" data-tip-title="Change: Screenshot to Chat" data-tip-body="Rebind the hotkey that captures the screen behind svc host and pastes it straight into your AI chat (Default: Ctrl + Shift + S).">Change</button>
+                  </div>
+                </div>
+                <div class="sv-settings-row">
+                  <span>Toggle Typing Mode</span>
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <span class="sv-hk-val" style="color:rgb(156,166,184);">Ctrl + Shift + F</span>
+                    <button type="button" class="sv-hk-change" data-sv-hk="3" data-tip-group="svc host · Hotkeys" data-tip-title="Change: Toggle Typing Mode" data-tip-body="Rebind the hotkey that turns Type: ON/OFF so keystrokes stay locked inside svc host (Default: Ctrl + Shift + F).">Change</button>
+                  </div>
+                </div>
+              </div>
+
+              <div style="text-align:center;font-size:11.5px;color:rgb(140,150,168);">Account: Authenticated  |  Settings saved automatically</div>
+
+              <div style="display:flex;justify-content:center;">
+                <button type="button" class="sv-btn is-on" data-sv-act="settings-back" style="padding:0 28px;height:30px;" data-tip-group="svc host · Settings" data-tip-title="Back to Overlay" data-tip-body="Saves all appearance and hotkey changes and returns to the main svc host browser & auto-typer view.">Back to Overlay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================================
+             WINDOW 2: svc weapon (Exact DirectX11 + ImGui Glowing UI)
+             ================================================================ -->
+        <div class="sim-win svcweapon-win" id="win-svcweapon" hidden aria-label="svc weapon interactive window">
+          <div class="resize-handle rh-l" data-resize="l" data-tip-group="svc weapon · Window" data-tip-title="Left Edge Resize" data-tip-body="Drag the left border to resize svc weapon horizontally."></div>
+          <div class="resize-handle rh-r" data-resize="r" data-tip-group="svc weapon · Window" data-tip-title="Right Edge Resize" data-tip-body="Drag the right border to adjust width cleanly while staying pinned on top."></div>
+          <div class="resize-handle rh-b" data-resize="b" data-tip-group="svc weapon · Window" data-tip-title="Bottom Edge Resize" data-tip-body="Drag the bottom border to give the embedded AI view more vertical space."></div>
+          <div class="resize-handle rh-br" data-resize="br" data-tip-group="svc weapon · Window" data-tip-title="Corner Resize" data-tip-body="Drag the bottom-right corner to resize width and height together."></div>
+
+          <!-- Exact Header Bar (Gradient + Glowing Cyan Separator + Back/Fwd + Screenshot + Settings + Close) -->
+          <div class="sw-header" id="sw-header" data-tip-group="svc weapon · Header" data-tip-title="Title Bar (Drag to Move)" data-tip-body="Click and drag anywhere on this glowing top bar to position svc weapon over your call or exam window.">
+            <span class="sw-title">svc weapon</span>
+
+            <div class="sw-nav-mid" id="sw-nav-mid">
+              <button type="button" class="sw-tb-btn" data-sw-act="tb-back" data-tip-group="svc weapon · Title Bar" data-tip-title="&lt; Back" data-tip-body="Navigates backward in the embedded AI or browser history.">&lt; Back</button>
+              <button type="button" class="sw-tb-btn" data-sw-act="tb-fwd" data-tip-group="svc weapon · Title Bar" data-tip-title="Fwd &gt;" data-tip-body="Navigates forward in the embedded AI or browser history.">Fwd &gt;</button>
+            </div>
+
+            <div class="sw-hdr-icons">
+              <button type="button" class="sw-ico-btn" data-sw-act="cap" aria-label="Take Screenshot" data-tip-group="svc weapon · Title Bar" data-tip-title="Take Screenshot (+)" data-tip-body="Captures a screenshot of the question behind svc weapon and automatically pastes it into your active AI prompt.">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>
+              </button>
+              <button type="button" class="sw-ico-btn" id="sw-settings-btn" data-sw-act="settings" aria-label="Settings" data-tip-group="svc weapon · Title Bar" data-tip-title="Settings (⚙)" data-tip-body="Opens the svc weapon Settings page to switch between Interview & Browser mode, pick any glow color on the wheel, change opacity, configure hotkeys, or enter Whisper API keys.">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+              </button>
+              <button type="button" class="sw-ico-btn sw-close" data-sw-act="close" aria-label="Close" data-tip-group="svc weapon · Title Bar" data-tip-title="Close (⊗)" data-tip-body="Cleanly exits svc weapon (normal OS window close is blocked so nothing closes it by accident).">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m14.8 9.2-5.6 5.6M9.2 9.2l5.6 5.6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Main View (RenderInterviewPage / RenderBrowserPage) -->
+          <div class="sw-body" id="sw-main-view">
+            <div id="sw-interview-controls" style="display:grid;gap:6px;">
+              <!-- Exact 5 AI Symbol Buttons Row -->
+              <div class="sw-ai-row">
+                <button type="button" class="sw-ai-btn is-active" data-sw-ai="ChatGPT" data-sw-url="https://chatgpt.com" data-tip-group="svc weapon · Interview Bar" data-tip-title="ChatGPT" data-tip-body="Switches the embedded AI browser straight to ChatGPT for instant interview answers.">
+                  <svg class="sw-ai-svg" viewBox="0 0 24 24" fill="none" stroke="#74dbaf" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="5.5" r="2.8"/><circle cx="17.6" cy="8.8" r="2.8"/><circle cx="17.6" cy="15.2" r="2.8"/><circle cx="12" cy="18.5" r="2.8"/><circle cx="6.4" cy="15.2" r="2.8"/><circle cx="6.4" cy="8.8" r="2.8"/></svg>
+                  <span>ChatGPT</span>
+                </button>
+                <button type="button" class="sw-ai-btn" data-sw-ai="Grok" data-sw-url="https://grok.com" data-tip-group="svc weapon · Interview Bar" data-tip-title="Grok" data-tip-body="Switches the embedded AI browser straight to Grok.">
+                  <svg class="sw-ai-svg" viewBox="0 0 24 24" fill="none" stroke="#e6eaf2" stroke-width="2"><circle cx="12" cy="12" r="7.5"/><path d="M5.5 18.5 18.5 5.5"/></svg>
+                  <span>Grok</span>
+                </button>
+                <button type="button" class="sw-ai-btn" data-sw-ai="Gemini" data-sw-url="https://gemini.google.com" data-tip-group="svc weapon · Interview Bar" data-tip-title="Gemini" data-tip-body="Switches the embedded AI browser straight to Gemini.">
+                  <svg class="sw-ai-svg" viewBox="0 0 24 24" fill="#73b8ff"><path d="M12 2.5 14.4 9.6 21.5 12 14.4 14.4 12 21.5 9.6 14.4 2.5 12 9.6 9.6z"/></svg>
+                  <span>Gemini</span>
+                </button>
+                <button type="button" class="sw-ai-btn" data-sw-ai="DeepSeek" data-sw-url="https://chat.deepseek.com" data-tip-group="svc weapon · Interview Bar" data-tip-title="DeepSeek" data-tip-body="Switches the embedded AI browser straight to DeepSeek.">
+                  <svg class="sw-ai-svg" viewBox="0 0 24 24" fill="none" stroke="#5ca8ff" stroke-width="1.8"><circle cx="12" cy="12" r="7.5"/><path d="M7.5 14.5 12 7.5l5 7z"/><circle cx="13.5" cy="11.5" r="1.2" fill="#5ca8ff"/></svg>
+                  <span>DeepSeek</span>
+                </button>
+                <button type="button" class="sw-ai-btn" data-sw-ai="Google" data-sw-url="https://www.google.com" data-tip-group="svc weapon · Interview Bar" data-tip-title="Google" data-tip-body="Switches the embedded view to Google Search.">
+                  <svg class="sw-ai-svg" viewBox="0 0 24 24" fill="none" stroke="#8cc8ff" stroke-width="2"><path d="M18.2 7.5A7.5 7.5 0 1 0 19.5 12h-7.5"/></svg>
+                  <span>Google</span>
+                </button>
+              </div>
+
+              <!-- Row 2a: Audio Output Source + Refresh 'R' -->
+              <div class="sw-audio-row">
+                <span>Audio:</span>
+                <select class="sw-select" id="sw-audio-select" aria-label="Audio output source" data-tip-group="svc weapon · Interview Audio" data-tip-title="Audio Output Source" data-tip-body="Choose which audio output svc weapon listens to—Headphones, Auto (Call / Active Output), or System Speaker—so interviewer speech is transcribed cleanly.">
+                  <option value="headphones">Headphones (Realtek(R) Audio)</option>
+                  <option value="auto">Auto (Call / Active Output)</option>
+                  <option value="console">System Speaker (Default Output)</option>
+                </select>
+                <button type="button" class="sw-small-btn" data-sw-act="refresh-aud" data-tip-group="svc weapon · Interview Audio" data-tip-title="R (Refresh Audio Devices)" data-tip-body="Re-scans connected headphones, speakers, or Bluetooth call devices and reconnects live audio capture.">R</button>
+              </div>
+
+              <!-- Row 2b: Status Dot + Listen: OFF/ON / Copy / Clear -->
+              <div class="sw-listen-row">
+                <span class="sw-status-left">
+                  <span class="sw-status-dot is-paused" id="sw-status-dot"></span>
+                  <span id="sw-status-txt">Listening paused</span>
+                </span>
+                <div style="display:flex;gap:4px;">
+                  <button type="button" class="sw-small-btn" id="sw-listen-btn" data-sw-act="listen" data-tip-group="svc weapon · Interview Controls" data-tip-title="Listen: OFF / ON" data-tip-body="Starts or pauses live speech-to-text transcription of the interviewer's voice.">Listen: OFF</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="sub-copy" data-tip-group="svc weapon · Interview Controls" data-tip-title="Copy" data-tip-body="Copies the live subtitle text directly to your clipboard.">Copy</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="sub-clear" data-tip-group="svc weapon · Interview Controls" data-tip-title="Clear" data-tip-body="Clears the subtitle box so the next interview question starts fresh.">Clear</button>
+                </div>
+              </div>
+
+              <!-- Row 3: Exact FloatingInputGhostScaled (82px subtitle box) -->
+              <div class="sw-sub-wrap">
+                <span class="sw-sub-float-lbl">Voice subtitles (Enter / Arrow -&gt; AI)</span>
+                <div class="sw-sub-box" data-tip-group="svc weapon · Subtitles" data-tip-title="Voice Subtitles Box" data-tip-body="Displays real-time transcribed interviewer questions. Edit or press Enter / click the send triangle to submit straight to AI.">
+                  <textarea class="sw-sub-input" id="sw-sub-input" spellcheck="false" placeholder=""></textarea>
+                  <button type="button" class="sw-send-arrow" data-sw-act="sub-send" aria-label="Send subtitle to AI" data-tip-group="svc weapon · Subtitles" data-tip-title="Send Triangle (Submit to AI)" data-tip-body="Pastes the current subtitle text directly into the active AI chat below and submits it automatically.">
+                    <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" style="display:none;"/><polygon points="5,4 20,12 5,20 8,12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Browser Mode Paste Screenshot Button -->
+            <button type="button" class="sw-paste-bar" id="sw-paste-banner" data-sw-act="paste-shot" hidden data-tip-group="svc weapon · Browser Mode" data-tip-title="Paste Screenshot to Page" data-tip-body="Shown when a screenshot is captured in Browser mode—clicks to paste the image directly into the webpage.">
+              Paste Screenshot to Page
+            </button>
+
+            <!-- Row 4: Exact Embedded Dark AI Workspace (ChatGPT / Grok / Gemini / DeepSeek / Google) -->
+            <div class="sw-browser-surface" data-tip-group="svc weapon · Embedded AI" data-tip-title="Embedded Stealth AI Browser" data-tip-body="Live AI workspace embedded inside svc weapon and invisible to screen share & meeting recording. Use the 5 pills above or Settings -> Browser Mode.">
+              <div class="sw-gpt-top">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span class="sw-gpt-sb" aria-hidden="true">◫</span>
+                  <span class="sw-gpt-brand" id="sw-ai-brand">ChatGPT</span>
+                </div>
+                <span class="sw-gpt-upgrade">✦ Upgrade</span>
+                <span class="sw-gpt-temp" aria-hidden="true">◌</span>
+              </div>
+
+              <div class="sw-gpt-mid">
+                <h4 class="sw-gpt-h4" id="sw-ai-heading">What's on the agenda today?</h4>
+                <div class="sw-gpt-list" id="sw-ai-suggestions">
+                  <div class="sw-gpt-item">Create an image or sticker</div>
+                  <div class="sw-gpt-item">Write or edit</div>
+                  <div class="sw-gpt-item">Search the web</div>
+                </div>
+              </div>
+
+              <div class="sw-gpt-composer">
+                <span class="sw-gpt-plus">+</span>
+                <span class="sw-gpt-ph" id="sw-ai-ph">Ask ChatGPT</span>
+                <div class="sw-gpt-acts">
+                  <svg viewBox="0 0 24 24" class="sw-gpt-mic"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Z"/><path d="M19 11a7 7 0 0 1-14 0"/></svg>
+                  <span class="sw-gpt-voice">lll</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EXACT Settings Page (RenderSettingsPage — Pages 5 & 6) -->
+          <div class="sw-body" id="sw-settings-view" hidden>
+            <div class="sw-settings-title">SETTINGS</div>
+
+            <div class="sw-settings-scroll">
+              <!-- Interface Mode -->
+              <div class="sw-set-box">
+                <div class="sw-mode-row">
+                  <span>Interface Mode:</span>
+                  <label class="sw-radio" data-tip-group="svc weapon · Settings" data-tip-title="Interface Mode: Interview" data-tip-body="Shows the 5 AI quick-switch pills, audio device selector, Listen: OFF/ON, and live voice subtitle box above the embedded AI view.">
+                    <input type="radio" name="sw-mode" checked data-sw-act="mode-interview"> Interview
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Settings" data-tip-title="Interface Mode: Browser" data-tip-body="Switches to full-height stealth Browser Mode without interview strips, built for exam screens and fast screenshot pasting.">
+                    <input type="radio" name="sw-mode" data-sw-act="mode-browser"> Browser
+                  </label>
+                </div>
+              </div>
+
+              <!-- Interface Color (Exact ImGui ColorPicker3 Hue Wheel + Inner Shaded Triangle) -->
+              <div class="sw-set-box" data-tip-group="svc weapon · Settings" data-tip-title="Interface Color Wheel & Triangle" data-tip-body="Pick any accent hue on the outer rainbow ring and saturation/brightness on the inner triangle for the glowing border, header line, active buttons, and neon checkboxes.">
+                <span style="color:#d0d6e2;">Interface Color</span>
+                <div class="sw-picker-wrap">
+                  <div class="sw-hue-wheel" id="sw-hue-wheel" title="Click to cycle interface glow hue">
+                    <div class="sw-wheel-hole">
+                      <svg class="sw-sv-triangle" viewBox="0 0 100 100" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="swTriTint" x1="0%" y1="0%" x2="100%" y2="50%">
+                            <stop offset="0%" stop-color="#ffffff"/>
+                            <stop offset="100%" stop-color="var(--sw-accent, #59c7ff)"/>
+                          </linearGradient>
+                          <linearGradient id="swTriDark" x1="50%" y1="0%" x2="20%" y2="100%">
+                            <stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+                            <stop offset="100%" stop-color="#000000"/>
+                          </linearGradient>
+                        </defs>
+                        <polygon points="18,16 92,50 18,84" fill="url(#swTriTint)"/>
+                        <polygon points="18,16 92,50 18,84" fill="url(#swTriDark)" opacity="0.68"/>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- HotkeyWidget Boxes (exact Page 5 layout) -->
+              <div class="sw-set-box" data-tip-group="svc weapon · Hotkeys" data-tip-title="Toggle Visibility (Global)" data-tip-body="Sets the Ctrl / Alt / Shift modifiers and key to hide or reveal svc weapon instantly from anywhere (Default: Alt + /).">
+                <span style="color:#9ca3b0;">Toggle Visibility (Global)</span>
+                <div class="sw-hk-line">
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Ctrl</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Alt</span><span class="sw-neon-box is-checked">✓</span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Shift</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-hk-key" data-sw-hk="/">/</button>
+                </div>
+              </div>
+
+              <div class="sw-set-box" data-tip-group="svc weapon · Hotkeys" data-tip-title="Take Screenshot" data-tip-body="Sets a global hotkey to capture the screen behind svc weapon without opening the window.">
+                <span style="color:#9ca3b0;">Take Screenshot</span>
+                <div class="sw-hk-line">
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Ctrl</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Alt</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Shift</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-hk-key" data-sw-hk="-">-</button>
+                </div>
+              </div>
+
+              <div class="sw-set-box" data-tip-group="svc weapon · Hotkeys" data-tip-title="Paste Screenshot to Browser" data-tip-body="Sets a global hotkey to paste your latest captured screenshot directly into the active AI browser prompt.">
+                <span style="color:#9ca3b0;">Paste Screenshot to Browser</span>
+                <div class="sw-hk-line">
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Ctrl</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Alt</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-neon-chk" data-sw-chk><span>Shift</span><span class="sw-neon-box"></span></button>
+                  <button type="button" class="sw-hk-key" data-sw-hk="-">-</button>
+                </div>
+              </div>
+
+              <!-- Window Opacity -->
+              <div class="sw-set-box" data-tip-group="svc weapon · Settings" data-tip-title="Window Opacity (0.20 - 1.00)" data-tip-body="Slides window transparency smoothly from 20% to 100% so background interview or exam content stays readable.">
+                <div style="display:flex;justify-content:space-between;">
+                  <span>Window Opacity</span>
+                  <span id="sw-op-val">1.00</span>
+                </div>
+                <input type="range" id="sw-op-slider" min="0.2" max="1" step="0.05" value="1" style="accent-color:var(--sw-accent);">
+              </div>
+
+              <!-- Status Information -->
+              <div class="sw-set-box" data-tip-group="svc weapon · Settings" data-tip-title="Status Information" data-tip-body="Displays current build version and active session status.">
+                <span style="color:#9ca3b0;">Status Information</span>
+                <span>Version: 999.0.0.0.0.0</span>
+                <span>State: Authenticated</span>
+              </div>
+
+              <!-- INTERVIEW WHISPER SPEECH-TO-TEXT API -->
+              <div class="sw-set-box" data-tip-group="svc weapon · Settings" data-tip-title="Interview Whisper Speech-to-Text API" data-tip-body="Configure your Groq or OpenAI Whisper API key and language (e.g. en) for real-time interviewer voice transcription.">
+                <span style="color:var(--sw-accent);font-weight:700;padding-bottom:4px;border-bottom:1px solid rgba(var(--sw-accent-rgb),0.3);">INTERVIEW WHISPER SPEECH-TO-TEXT API</span>
+                <span>Groq API Key (gsk_...):</span>
+                <div class="sw-api-row">
+                  <input type="password" class="sw-api-input" id="sw-groq-input" value="gsk_sample_key_demo" readonly aria-label="Groq API key preview">
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-groq">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-groq">Clear</button>
+                </div>
+                <span>OpenAI API Key (sk-...):</span>
+                <div class="sw-api-row">
+                  <input type="password" class="sw-api-input" id="sw-openai-input" value="" placeholder="Optional fallback key" readonly aria-label="OpenAI API key preview">
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-openai">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-openai">Clear</button>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span>Language (e.g. en):</span>
+                  <input type="text" class="sw-api-input" value="en" style="max-width:52px;text-align:center;" readonly aria-label="Language">
+                </div>
+                <span style="font-size:11px;color:#8890a0;">Uses Groq if entered, otherwise OpenAI. AI chats use browser login.</span>
+                <span style="font-size:11px;color:#8890a0;" id="sw-stt-status">Status: Interview subtitles idle</span>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px;">
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-groq">Get Groq API Key</button>
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-openai">Get OpenAI API Key</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- NeoWaveButton Back -->
+            <button type="button" class="sw-back-btn" id="sw-back-btn" data-sw-act="back-main" data-tip-group="svc weapon · Settings" data-tip-title="BACK TO INTERVIEW / BROWSER" data-tip-body="Saves all mode, glow color, opacity, and hotkey updates and returns straight to your live workspace.">BACK TO INTERVIEW</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Hover & Click Inspector Panel -->
+      <div class="inspector-bar" role="status" aria-live="polite">
+        <div class="inspector-left">
+          <span class="mono" id="inspector-tag">svc host · Exam Specific</span>
+          <h3 id="inspector-title">Hover or click any button</h3>
+        </div>
+        <p class="inspector-body" id="inspector-body">
+          Move your cursor over (or click) any button, slider, or Settings option inside the window above to see exactly what it does. Drag the title bar to move or borders to resize.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONLY TWO TOOLS Lineup Section -->
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Two tools. <span class="grad-text">Zero compromise.</span></h2>
+        </div>
+        <p>Built exclusively for high-stakes exams and live interviews. Test either window above and reach out directly on Telegram, Instagram, or Email.</p>
+      </div>
+
+      <div class="tools-two-grid">
+        <!-- Tool 1: svc host (Fully Exam Specific) -->
+        <article class="tool-showcase-card">
+          <div class="tool-visual">
+            <div class="tool-visual-inner">
+              <svg width="78" height="78" viewBox="0 0 78 78" fill="none" aria-hidden="true">
+                <rect x="8" y="13" width="62" height="52" rx="10" fill="#0d1b36" stroke="#0ea5e9" stroke-width="2"/>
+                <path d="M8 25h62" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+                <path d="M48 25v40" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+                <rect x="16" y="34" width="24" height="6" rx="3" fill="#38bdf8"/>
+                <rect x="16" y="45" width="18" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+                <rect x="53" y="32" width="12" height="5" rx="2" fill="#22c55e"/>
+                <rect x="53" y="40" width="12" height="12" rx="2" fill="rgba(255,255,255,0.15)"/>
+              </svg>
+              <span class="mono" style="color:#7dd3fc;">FULLY EXAM SPECIFIC</span>
+            </div>
+          </div>
+
+          <div class="tool-body">
+            <div>
+              <span class="tool-pill">EXAM SPECIFIC</span>
+              <h3>svc host</h3>
+              <p>Purpose-built for proctored &amp; locked-down exams. Gives you a discreet split-screen browser alongside an integrated auto-typer and instant screenshot/OCR helper.</p>
+              <ul class="tool-bullets">
+                <li>One-click Snap &amp; OCR to send exam questions straight to AI</li>
+                <li>Type: ON/OFF keyboard lock keeps keystrokes invisible behind the window</li>
+                <li>Built-in 10–200 WPM natural auto-typer with Start, Pause, Stop &amp; Reset</li>
+                <li>Instant transparency (- / +) and split-second Hide hotkey</li>
+              </ul>
+            </div>
+
+            <div class="tool-foot">
+              <button type="button" class="tool-try-btn" data-jump-tool="svchost">Open svc host Window ↑</button>
+              <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="arrow-btn" aria-label="Contact on Telegram about svc host">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tool 2: svc weapon (Interview & Exam Specific) -->
+        <article class="tool-showcase-card">
+          <div class="tool-visual">
+            <div class="tool-visual-inner">
+              <svg width="78" height="78" viewBox="0 0 78 78" fill="none" aria-hidden="true">
+                <rect x="8" y="13" width="62" height="52" rx="12" fill="#0d1b36" stroke="#7c3aed" stroke-width="2"/>
+                <path d="M8 26h62" stroke="rgba(167,139,250,0.35)" stroke-width="1.5"/>
+                <rect x="14" y="32" width="10" height="5" rx="2" fill="#38bdf8"/>
+                <rect x="27" y="32" width="10" height="5" rx="2" fill="rgba(255,255,255,0.2)"/>
+                <rect x="40" y="32" width="10" height="5" rx="2" fill="rgba(255,255,255,0.2)"/>
+                <rect x="53" y="32" width="11" height="5" rx="2" fill="rgba(255,255,255,0.2)"/>
+                <rect x="14" y="42" width="50" height="16" rx="4" fill="rgba(124,58,237,0.22)" stroke="rgba(167,139,250,0.45)"/>
+              </svg>
+              <span class="mono" style="color:#c4b5fd;">INTERVIEW &amp; EXAM SPECIFIC</span>
+            </div>
+          </div>
+
+          <div class="tool-body">
+            <div>
+              <span class="tool-pill">INTERVIEW &amp; EXAM</span>
+              <h3>svc weapon</h3>
+              <p>Your complete stealth companion for live technical interviews, calls, and exams — combining live voice transcription with instant multi-AI switching and browser mode.</p>
+              <ul class="tool-bullets">
+                <li>Live interviewer audio listener turns spoken questions into instant subtitles</li>
+                <li>One-click switch between ChatGPT, Grok, Gemini, DeepSeek &amp; Google</li>
+                <li>Instant screenshot capture &amp; direct paste into your active AI session</li>
+                <li>Switch cleanly between Interview Mode and full Browser Mode anytime</li>
+              </ul>
+            </div>
+
+            <div class="tool-foot">
+              <button type="button" class="tool-try-btn" data-jump-tool="svcweapon">Open svc weapon Window ↑</button>
+              <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="arrow-btn" aria-label="Contact on Telegram about svc weapon">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advertisement Bento Section (Benefits Only) -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="features-head">
+        <h2>
+          Designed for moments<br>
+          <span class="grad-text">where results matter.</span>
+        </h2>
+        <p>Everything in svc host and svc weapon is built to stay invisible, save seconds under pressure, and keep you completely in control.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-card bento-dark span-7">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M17.9 17.9A10 10 0 0 1 12 20c-7 0-11-8-11-8a18.5 18.5 0 0 1 5.1-5.9M9.9 4.2A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2"/><path d="m2 2 20 20"/></svg>
+          </span>
+          <h3>Invisible to Screen Share &amp; Recordings</h3>
+          <p>Share your screen in meetings, interviews, or proctored sessions with total confidence — your overlay stays visible only to your eyes.</p>
+        </article>
+
+        <article class="bento-card bento-light span-5">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+          </span>
+          <h3>Natural Human Auto-Typing</h3>
+          <p>Paste long answers or code and let svc host type them at your chosen pace (10–200 WPM) with instant pause, resume, and reset controls.</p>
+        </article>
+
+        <article class="bento-card bento-light span-5">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3Z"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5M9 20.5h6"/></svg>
+          </span>
+          <h3>Live Voice Interview Assist</h3>
+          <p>In svc weapon, capture questions directly from your speaker or headset audio and push them straight to ChatGPT, Grok, Gemini, or DeepSeek in one click.</p>
+        </article>
+
+        <article class="bento-card bento-dark span-7">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+          </span>
+          <h3>Snap Questions Straight From Screen</h3>
+          <p>Skip manual retyping — capture any problem on your screen with a hotkey and paste it directly into your AI workspace without switching windows.</p>
+        </article>
+
+        <article class="bento-card bento-dark span-7">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <h3>Full Opacity, Resize &amp; Hotkey Freedom</h3>
+          <p>Resize the window to any corner, fade its opacity down so background questions stay clear, or hide everything instantly with one key combination.</p>
+        </article>
+
+        <article class="bento-card bento-light span-5">
+          <span class="bento-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Direct Personal Support</h3>
+          <p>No sign-up walls or automated ticket loops. Reach the creator directly on Telegram, Instagram, or Email for fast answers and setup help.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq-section" id="faq">
+    <div class="wrap">
+      <div class="faq-grid">
+        <div class="faq-left">
+          <h2>
+            The answers that<br>
+            <span class="grad-text">actually matter.</span>
+          </h2>
+          <p>Have a question about svc host or svc weapon? Message us directly — no login or account required.</p>
+
+          <div class="faq-contacts">
+            <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.5 10.8l6.8 2.4 2.4 6.8 3.6-4.2 4.7 3.5z"/></svg>
+              Telegram
+            </a>
+            <a href="https://www.instagram.com/itsurweapon/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              Instagram
+            </a>
+            <a href="mailto:svcweapon@gmail.com" class="btn-secondary" data-copy-email="svcweapon@gmail.com">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open" data-faq>
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>What is the difference between svc host and svc weapon?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <strong>svc host</strong> is built purely for exams — giving you a discreet browser, Snap/OCR capture, Type: ON keyboard lock, and a 10–200 WPM auto-typer. <strong>svc weapon</strong> is built for both interviews and exams, adding live interviewer voice subtitles alongside multi-AI switching and browser mode.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How do the interactive windows on this website work?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              Both windows match the real layout of svc host and svc weapon. Hover or click any button (including inside the Settings page) to see what it does, or drag the title bar and borders to move and resize the window.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Do I need to sign up or log in on this website?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              No. There is zero login or sign-up on this site. Whenever you are ready, contact us directly via Telegram, Instagram, or Email.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How do I contact you to get started?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              Message directly on Telegram at <strong>t.me/itsurweapon</strong>, on Instagram at <strong>@itsurweapon</strong>, or email <strong>svcweapon@gmail.com</strong>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Dark Grid Closing CTA + Giant itsurweapon Watermark Footer -->
+<footer class="footer" id="contact">
+  <div class="wrap footer-inner">
+    <div class="footer-cta">
+      <div>
+        <span class="mono">DIRECT CONTACT · NO SIGN-UP</span>
+        <h2>
+          Built for stealth.<br>
+          Ready when you are.
+        </h2>
+        <p>Test svc host and svc weapon interactively above, then message directly on Telegram, Instagram, or Email.</p>
+      </div>
+
+      <div class="footer-btns">
+        <a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer" class="cta-white">
+          <span>Telegram @itsurweapon</span>
+          <span class="cta-white-ico" aria-hidden="true">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </span>
+        </a>
+        <a href="https://www.instagram.com/itsurweapon/" target="_blank" rel="noopener noreferrer" class="cta-outline">
+          Instagram @itsurweapon
+        </a>
+        <a href="mailto:svcweapon@gmail.com" class="cta-outline" data-copy-email="svcweapon@gmail.com">
+          svcweapon@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <h4>TOOLS</h4>
+        <ul>
+          <li><a href="#tools" data-jump-tool="svchost">svc host (Exam Specific)</a></li>
+          <li><a href="#tools" data-jump-tool="svcweapon">svc weapon (Interview &amp; Exam)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="#interactive">Interactive Windows</a></li>
+          <li><a href="#features">Benefits</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>DIRECT CONTACT</h4>
+        <ul>
+          <li><a href="https://t.me/itsurweapon" target="_blank" rel="noopener noreferrer">Telegram: t.me/itsurweapon</a></li>
+          <li><a href="https://www.instagram.com/itsurweapon/" target="_blank" rel="noopener noreferrer">Instagram: @itsurweapon</a></li>
+          <li><a href="mailto:svcweapon@gmail.com" data-copy-email="svcweapon@gmail.com">Email: svcweapon@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wordmark" aria-hidden="true">itsurweapon</div>
+
+    <div class="footer-bottom">
+      <span class="mono">2026 ITSURWEAPON · EXAM &amp; INTERVIEW OVERLAYS</span>
+      <span class="mono">TG: @ITSURWEAPON · IG: @ITSURWEAPON · SVCWEAPON@GMAIL.COM</span>
+    </div>
+  </div>
+</footer>
+
+<div class="hover-tooltip" id="hover-tooltip" role="tooltip" aria-hidden="true"></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script src="./site.js" defer></script>
+</body>
+</html>
