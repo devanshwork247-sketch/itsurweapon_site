@@ -6,6 +6,7 @@
   <title>itsurweapon — Stealth Exam &amp; Interview Overlay Tools</title>
   <meta name="description" content="Explore svc host (exam specific) and svc weapon (interview &amp; exam specific) with exact interactive windows. Hover or click any control to see what it does. No login, no sign-up.">
   <link rel="stylesheet" href="./site.css">
+  <meta name="google-site-verification" content="XWmg_GjAJhPHN7-hTL0TzIw8Da5pT0M5ICxT1VYBaFU" />
 </head>
 <body>
 
@@ -556,9 +557,12 @@
 
           <!-- EXACT Settings Page (RenderSettingsPage — Pages 5 & 6) -->
           <div class="sw-body" id="sw-settings-view" hidden>
-            <div class="sw-settings-title">SETTINGS</div>
+            <div class="sw-settings-title">
+              <span>SETTINGS</span>
+              <button type="button" class="sw-scroll-jump" id="sw-stt-jump" data-sw-act="jump-stt" data-tip-group="svc weapon · Settings" data-tip-title="Jump to API Keys &amp; Voice Language" data-tip-body="Scrolls directly down to the INTERVIEW SPEECH-TO-TEXT API (4-WAY FAILOVER) card with Groq, OpenAI, Deepgram, Gemini keys, Subtitle Lang, and Voice Capture settings.">API Keys &amp; Voice ↓</button>
+            </div>
 
-            <div class="sw-settings-scroll">
+            <div class="sw-settings-scroll" id="sw-settings-scroll">
               <!-- Interface Mode -->
               <div class="sw-set-box">
                 <div class="sw-mode-row">
@@ -644,30 +648,88 @@
                 <span>State: Authenticated</span>
               </div>
 
-              <!-- INTERVIEW WHISPER SPEECH-TO-TEXT API -->
-              <div class="sw-set-box" data-tip-group="svc weapon · Settings" data-tip-title="Interview Whisper Speech-to-Text API" data-tip-body="Configure your Groq or OpenAI Whisper API key and language (e.g. en) for real-time interviewer voice transcription.">
-                <span style="color:var(--sw-accent);font-weight:700;padding-bottom:4px;border-bottom:1px solid rgba(var(--sw-accent-rgb),0.3);">INTERVIEW WHISPER SPEECH-TO-TEXT API</span>
+              <!-- INTERVIEW SPEECH-TO-TEXT API (4-WAY FAILOVER) -->
+              <div class="sw-set-box" id="sw-stt-box" data-tip-group="svc weapon · Settings" data-tip-title="Interview Speech-to-Text API (4-Way Failover)" data-tip-body="Configure 4-way automatic speech-to-text failover across Groq, OpenAI, Deepgram, and Gemini so interviewer subtitles never stop if one provider hits a rate limit or runs out of credits.">
+                <span style="color:var(--sw-accent);font-weight:700;padding-bottom:4px;border-bottom:1px solid rgba(var(--sw-accent-rgb),0.3);">INTERVIEW SPEECH-TO-TEXT API (4-WAY FAILOVER)</span>
+
+                <div class="sw-radio-row">
+                  <span>Primary:</span>
+                  <label class="sw-radio" data-tip-group="svc weapon · Failover STT" data-tip-title="Primary STT: Groq" data-tip-body="Uses Groq Whisper first for ultra-fast subtitles, falling back automatically to OpenAI, Deepgram, or Gemini if limited.">
+                    <input type="radio" name="sw-stt-primary" value="groq" checked data-sw-stt-primary="groq"> Groq
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Failover STT" data-tip-title="Primary STT: OpenAI" data-tip-body="Uses OpenAI speech recognition first before failing over to the next configured provider.">
+                    <input type="radio" name="sw-stt-primary" value="openai" data-sw-stt-primary="openai"> OpenAI
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Failover STT" data-tip-title="Primary STT: Deepgram" data-tip-body="Uses Deepgram ($200 free credit) as the primary live transcription engine.">
+                    <input type="radio" name="sw-stt-primary" value="deepgram" data-sw-stt-primary="deepgram"> Deepgram
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Failover STT" data-tip-title="Primary STT: Gemini" data-tip-body="Uses Gemini free-tier audio understanding as the primary live interviewer transcriber.">
+                    <input type="radio" name="sw-stt-primary" value="gemini" data-sw-stt-primary="gemini"> Gemini
+                  </label>
+                </div>
+
                 <span>Groq API Key (gsk_...):</span>
                 <div class="sw-api-row">
                   <input type="password" class="sw-api-input" id="sw-groq-input" value="gsk_sample_key_demo" readonly aria-label="Groq API key preview">
-                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-groq">Paste</button>
-                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-groq">Clear</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-groq" data-tip-group="svc weapon · Failover STT" data-tip-title="Paste Groq Key" data-tip-body="Pastes your Groq API key from the clipboard and resets any cooldown timer.">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-groq" data-tip-group="svc weapon · Failover STT" data-tip-title="Clear Groq Key" data-tip-body="Clears the stored Groq API key.">Clear</button>
                 </div>
+
                 <span>OpenAI API Key (sk-...):</span>
                 <div class="sw-api-row">
                   <input type="password" class="sw-api-input" id="sw-openai-input" value="" placeholder="Optional fallback key" readonly aria-label="OpenAI API key preview">
-                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-openai">Paste</button>
-                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-openai">Clear</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-openai" data-tip-group="svc weapon · Failover STT" data-tip-title="Paste OpenAI Key" data-tip-body="Pastes your OpenAI API key as a primary or failover STT engine.">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-openai" data-tip-group="svc weapon · Failover STT" data-tip-title="Clear OpenAI Key" data-tip-body="Clears the stored OpenAI API key.">Clear</button>
                 </div>
-                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                  <span>Language (e.g. en):</span>
-                  <input type="text" class="sw-api-input" value="en" style="max-width:52px;text-align:center;" readonly aria-label="Language">
+
+                <span>Deepgram API Key ($200 free):</span>
+                <div class="sw-api-row">
+                  <input type="password" class="sw-api-input" id="sw-dg-input" value="" placeholder="Optional Deepgram failover key" readonly aria-label="Deepgram API key preview">
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-dg" data-tip-group="svc weapon · Failover STT" data-tip-title="Paste Deepgram Key" data-tip-body="Pastes your Deepgram key ($200 free credit) for automatic failover when other providers hit rate limits.">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-dg" data-tip-group="svc weapon · Failover STT" data-tip-title="Clear Deepgram Key" data-tip-body="Clears the stored Deepgram API key.">Clear</button>
                 </div>
-                <span style="font-size:11px;color:#8890a0;">Uses Groq if entered, otherwise OpenAI. AI chats use browser login.</span>
+
+                <span>Gemini API Key (Free tier):</span>
+                <div class="sw-api-row">
+                  <input type="password" class="sw-api-input" id="sw-gem-input" value="" placeholder="Optional Gemini failover key" readonly aria-label="Gemini API key preview">
+                  <button type="button" class="sw-small-btn" data-sw-act="api-paste-gem" data-tip-group="svc weapon · Failover STT" data-tip-title="Paste Gemini Key" data-tip-body="Pastes your Google AI Studio Gemini API key for free-tier speech failover.">Paste</button>
+                  <button type="button" class="sw-small-btn" data-sw-act="api-clear-gem" data-tip-group="svc weapon · Failover STT" data-tip-title="Clear Gemini Key" data-tip-body="Clears the stored Gemini API key.">Clear</button>
+                </div>
+
+                <div class="sw-radio-row">
+                  <span>Subtitle Lang:</span>
+                  <label class="sw-radio" data-tip-group="svc weapon · Language" data-tip-title="Subtitle Lang: English" data-tip-body="Locks speech recognition to clean English transcription (en).">
+                    <input type="radio" name="sw-stt-lang" value="en" checked data-sw-stt-lang="en"> English
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Language" data-tip-title="Subtitle Lang: Hinglish" data-tip-body="Auto-detects English &amp; Hindi/Hinglish and outputs easy-to-read Roman Hinglish subtitles.">
+                    <input type="radio" name="sw-stt-lang" value="hinglish" data-sw-stt-lang="hinglish"> Hinglish
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Language" data-tip-title="Subtitle Lang: Hindi-&gt;Roman" data-tip-body="Forces Hindi recognition and transliterates spoken Hindi cleanly into Roman Hinglish text.">
+                    <input type="radio" name="sw-stt-lang" value="hi" data-sw-stt-lang="hi"> Hindi-&gt;Roman
+                  </label>
+                  <input type="text" class="sw-api-input" id="sw-lang-input" value="en" style="max-width:62px;text-align:center;" readonly aria-label="Language code" data-tip-group="svc weapon · Language" data-tip-title="Language Code" data-tip-body="Language code passed to Whisper: en, hinglish, hi, or any ISO code.">
+                </div>
+
+                <div class="sw-radio-row">
+                  <span>Voice Capture:</span>
+                  <label class="sw-radio" data-tip-group="svc weapon · Voice Capture" data-tip-title="Voice Capture: Balanced" data-tip-body="Recommended preset: groups natural sentences (1.3s pause, 25s cap) and filters background noise.">
+                    <input type="radio" name="sw-stt-vad" value="balanced" checked data-sw-stt-vad="balanced"> Balanced
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Voice Capture" data-tip-title="Voice Capture: Ultra Saver" data-tip-body="Minimum API credit usage using longer 1.7s silence pauses and 30s chunks.">
+                    <input type="radio" name="sw-stt-vad" value="saver" data-sw-stt-vad="saver"> Ultra Saver
+                  </label>
+                  <label class="sw-radio" data-tip-group="svc weapon · Voice Capture" data-tip-title="Voice Capture: Fast" data-tip-body="Faster live subtitles (0.85s pause, 15s chunks) for rapid Q&amp;A interviews.">
+                    <input type="radio" name="sw-stt-vad" value="fast" data-sw-stt-vad="fast"> Fast
+                  </label>
+                </div>
+
+                <span style="font-size:11px;color:#8890a0;">Auto-switches Groq -&gt; OpenAI -&gt; Deepgram -&gt; Gemini when limits/credits hit. AI chats use browser login.</span>
                 <span style="font-size:11px;color:#8890a0;" id="sw-stt-status">Status: Interview subtitles idle</span>
                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px;">
-                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-groq">Get Groq API Key</button>
-                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-openai">Get OpenAI API Key</button>
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-groq" data-tip-group="svc weapon · Failover STT" data-tip-title="Get Groq API Key" data-tip-body="Opens Groq Console (console.groq.com/keys) so you can generate a fast Whisper key.">Get Groq API Key</button>
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-openai" data-tip-group="svc weapon · Failover STT" data-tip-title="Get OpenAI API Key" data-tip-body="Opens OpenAI API Keys (platform.openai.com/api-keys) for OpenAI Whisper.">Get OpenAI API Key</button>
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-dg" data-tip-group="svc weapon · Failover STT" data-tip-title="Get Deepgram ($200 Free)" data-tip-body="Opens Deepgram Console (console.deepgram.com) which includes $200 free transcription credit.">Get Deepgram ($200 Free)</button>
+                  <button type="button" class="sw-small-btn" style="height:24px;" data-sw-act="api-link-gem" data-tip-group="svc weapon · Failover STT" data-tip-title="Get Gemini Key (Free)" data-tip-body="Opens Google AI Studio (aistudio.google.com/apikey) for free-tier Gemini transcription.">Get Gemini Key (Free)</button>
                 </div>
               </div>
             </div>
