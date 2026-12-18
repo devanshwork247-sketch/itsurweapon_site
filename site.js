@@ -496,7 +496,13 @@
     const swHueWheel = document.getElementById("sw-hue-wheel");
     const swGroqInput = document.getElementById("sw-groq-input");
     const swOpenAiInput = document.getElementById("sw-openai-input");
+    const swDgInput = document.getElementById("sw-dg-input");
+    const swGemInput = document.getElementById("sw-gem-input");
+    const swLangInput = document.getElementById("sw-lang-input");
     const swSttStatus = document.getElementById("sw-stt-status");
+    const swSettingsScroll = document.getElementById("sw-settings-scroll");
+    const swSttBox = document.getElementById("sw-stt-box");
+    const swSttJump = document.getElementById("sw-stt-jump");
 
     const SW_SITES = {
       ChatGPT: {
@@ -582,6 +588,28 @@
         return;
       }
 
+      const sttProv = e.target.closest("[data-sw-stt-primary]");
+      if (sttProv) {
+        const provLabel = sttProv.getAttribute("data-sw-stt-primary");
+        if (swSttStatus) swSttStatus.textContent = "Status: Primary STT set to " + provLabel.toUpperCase() + " (4-way failover active)";
+        return;
+      }
+
+      const sttLang = e.target.closest("[data-sw-stt-lang]");
+      if (sttLang) {
+        const code = sttLang.getAttribute("data-sw-stt-lang");
+        if (swLangInput) swLangInput.value = code;
+        if (swSttStatus) swSttStatus.textContent = "Status: Subtitle language set to " + code;
+        return;
+      }
+
+      const sttVad = e.target.closest("[data-sw-stt-vad]");
+      if (sttVad) {
+        const vad = sttVad.getAttribute("data-sw-stt-vad");
+        if (swSttStatus) swSttStatus.textContent = "Status: Voice capture mode set to " + vad;
+        return;
+      }
+
       const btn = e.target.closest("[data-sw-act]");
       if (!btn) return;
       const act = btn.getAttribute("data-sw-act");
@@ -636,14 +664,46 @@
         if (swSttStatus) swSttStatus.textContent = "Status: OpenAI fallback key ready";
       } else if (act === "api-clear-openai") {
         if (swOpenAiInput) swOpenAiInput.value = "";
+        if (swSttStatus) swSttStatus.textContent = "Status: OpenAI key cleared";
+      } else if (act === "api-paste-dg") {
+        if (swDgInput) swDgInput.value = "dg_demo_200free_failover";
+        if (swSttStatus) swSttStatus.textContent = "Status: Deepgram failover key ready";
+      } else if (act === "api-clear-dg") {
+        if (swDgInput) swDgInput.value = "";
+        if (swSttStatus) swSttStatus.textContent = "Status: Deepgram key cleared";
+      } else if (act === "api-paste-gem") {
+        if (swGemInput) swGemInput.value = "AIzaDemoFreeTierGeminiKey";
+        if (swSttStatus) swSttStatus.textContent = "Status: Gemini failover key ready";
+      } else if (act === "api-clear-gem") {
+        if (swGemInput) swGemInput.value = "";
+        if (swSttStatus) swSttStatus.textContent = "Status: Gemini key cleared";
       } else if (act === "api-link-groq") {
         if (swSttStatus) swSttStatus.textContent = "Opens https://console.groq.com/keys in system browser";
       } else if (act === "api-link-openai") {
         if (swSttStatus) swSttStatus.textContent = "Opens https://platform.openai.com/api-keys in system browser";
+      } else if (act === "api-link-dg") {
+        if (swSttStatus) swSttStatus.textContent = "Opens https://console.deepgram.com/ ($200 free credit)";
+      } else if (act === "api-link-gem") {
+        if (swSttStatus) swSttStatus.textContent = "Opens https://aistudio.google.com/apikey (Free tier)";
+      } else if (act === "jump-stt") {
+        if (swSettingsScroll) {
+          const atBottom = swSettingsScroll.scrollTop > 160;
+          if (atBottom) {
+            swSettingsScroll.scrollTo({ top: 0, behavior: "smooth" });
+          } else if (swSttBox) {
+            swSettingsScroll.scrollTo({ top: swSttBox.offsetTop - 4, behavior: "smooth" });
+          }
+        }
       } else if (act === "back-main") {
         toggleSwSettings(false);
       }
     });
+
+    if (swSettingsScroll && swSttJump) {
+      swSettingsScroll.addEventListener("scroll", () => {
+        swSttJump.textContent = swSettingsScroll.scrollTop > 160 ? "↑ Top" : "API Keys & Voice ↓";
+      });
+    }
 
     if (swOpSlider) {
       swOpSlider.addEventListener("input", () => {
@@ -686,7 +746,7 @@
       }
       if (svcweaponWin) {
         svcweaponWin.style.width = "600px";
-        svcweaponWin.style.height = "550px";
+        svcweaponWin.style.height = "640px";
         svcweaponWin.style.opacity = "1";
         svcweaponWin.style.transform = "translate(0px, 0px)";
         svcweaponWin.dataset.tx = "0";
